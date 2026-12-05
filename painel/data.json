@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T17:52:13.892Z",
+ "atualizadoEm": "2026-12-05T17:53:25.082Z",
  "events": [
   {
    "id": 3013926,
@@ -84,6 +84,20 @@
    "publicado": true,
    "cancelado": false,
    "inscritos": 27
+  },
+  {
+   "id": 3676282,
+   "nome": "Evolução Intensiva | Apneia da Prematuridade (Cópia)",
+   "url": "https://www.sympla.com.br/evoluo-intensiva--apneia-da-prematuridade-cpia__3676282",
+   "inicio": "2026-12-09T22:00:00.000Z",
+   "fim": "2026-12-09T23:00:00.000Z",
+   "unidade": "Online",
+   "uf": "",
+   "local": "",
+   "tipo": "Outros",
+   "publicado": true,
+   "cancelado": false,
+   "inscritos": 0
   },
   {
    "id": 3582004,
