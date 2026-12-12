@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-11T02:30:54.494Z",
+ "atualizadoEm": "2026-12-12T02:21:59.531Z",
  "events": [
   {
    "id": 3013926,
@@ -41,7 +41,7 @@
    "tipo": "Evento científico",
    "publicado": true,
    "cancelado": false,
-   "inscritos": 77
+   "inscritos": 78
   },
   {
    "id": 3586470,
@@ -55,7 +55,7 @@
    "tipo": "Evento científico",
    "publicado": true,
    "cancelado": false,
-   "inscritos": 35
+   "inscritos": 36
   },
   {
    "id": 3637114,
@@ -70,6 +70,20 @@
    "publicado": true,
    "cancelado": false,
    "inscritos": 15
+  },
+  {
+   "id": 3681866,
+   "nome": "Workshop Harmonização Glútea",
+   "url": "https://www.sympla.com.br/workshop-harmonizao-gltea__3681866",
+   "inicio": "2026-12-14T22:00:00.000Z",
+   "fim": "2026-12-15T01:00:00.000Z",
+   "unidade": "Guarulhos",
+   "uf": "SP",
+   "local": "Faculdade Inspirar Guarulhos",
+   "tipo": "Curso",
+   "publicado": true,
+   "cancelado": false,
+   "inscritos": 9
   },
   {
    "id": 3578577,
