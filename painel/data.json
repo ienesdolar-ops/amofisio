@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T01:04:00.597Z",
+ "atualizadoEm": "2026-12-14T00:44:19.244Z",
  "events": [
   {
    "id": 3013926,
@@ -97,7 +97,7 @@
    "tipo": "Curso",
    "publicado": true,
    "cancelado": false,
-   "inscritos": 19
+   "inscritos": 21
   },
   {
    "id": 3578577,
