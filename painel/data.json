@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-14T00:44:19.244Z",
+ "atualizadoEm": "2026-12-15T06:28:51.018Z",
  "events": [
   {
    "id": 3013926,
@@ -55,7 +55,7 @@
    "tipo": "Evento científico",
    "publicado": true,
    "cancelado": false,
-   "inscritos": 36
+   "inscritos": 40
   },
   {
    "id": 3637114,
@@ -83,7 +83,7 @@
    "tipo": "Outros",
    "publicado": true,
    "cancelado": false,
-   "inscritos": 10
+   "inscritos": 11
   },
   {
    "id": 3681866,
@@ -97,7 +97,7 @@
    "tipo": "Curso",
    "publicado": true,
    "cancelado": false,
-   "inscritos": 21
+   "inscritos": 26
   },
   {
    "id": 3578577,
