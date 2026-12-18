@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T15:43:37.513Z",
+ "atualizadoEm": "2026-12-18T15:41:54.260Z",
  "events": [
   {
    "id": 3013926,
@@ -42,6 +42,20 @@
    "publicado": true,
    "cancelado": false,
    "inscritos": 78
+  },
+  {
+   "id": 3685731,
+   "nome": "Summit Ortho & Sports | Fisioterapia Ortopédica e Esportiva  Inspirar Borba Gato",
+   "url": "https://www.sympla.com.br/summit-ortho--sports--fisioterapia-ortopdica-e-esportiva--inspirar-borba-gato__3685731",
+   "inicio": "2027-02-27T11:30:00.000Z",
+   "fim": "2027-02-27T15:00:00.000Z",
+   "unidade": "São Paulo",
+   "uf": "SP",
+   "local": "FACULDADE INSPIRAR - BORBA GATO",
+   "tipo": "Outros",
+   "publicado": true,
+   "cancelado": false,
+   "inscritos": 0
   },
   {
    "id": 3637114,
