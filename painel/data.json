@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T15:38:12.883Z",
+ "atualizadoEm": "2026-12-27T15:59:53.828Z",
  "events": [
   {
    "id": 3013926,
@@ -55,7 +55,7 @@
    "tipo": "Evento científico",
    "publicado": true,
    "cancelado": false,
-   "inscritos": 42
+   "inscritos": 43
   },
   {
    "id": 3685731,
